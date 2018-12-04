@@ -1,3 +1,5 @@
+> This is work in progress and not a production ready app right now. Your feedback is welcome like via the [issues](https://github.com/holtwick/collect/issues) section.
+
 In general all content in Collect is structured as nodes. These nodes can have relationships like e.g. images being referenced from a note. These relations span a semantic net over the data inside of Collect and help retrieving and understanding information.
 
 ## Note
