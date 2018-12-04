@@ -20,6 +20,10 @@ Modules are an internal way of offering specfic handling for different content t
 - Media
 - Evernote
 
+## Search
+
+The search is very basic right now. It is a full text search but only for complete terms. If you are looking for `houses` the term `house` will not match but `house*` will.
+
 ## Privacy
 
 On creation of a Collect container a password can be set. This will be used to encrypt any data in that container. This way the data is protected in case the container is placed in a public or shared location. Please note that the local copy of the data is not encrypted.
