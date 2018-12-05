@@ -1,8 +1,8 @@
-Please also visit:
+Go to:
 
-- https://github.com/holtwick/collect/issues
-
-# Documentation
+- [Documentation](Documentation)
+- [Issues](https://github.com/holtwick/collect/issues)
+- [Support](https://collect-app.com/support)
 
 ## Features
 
