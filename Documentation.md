@@ -9,9 +9,7 @@ Notes can be updated by a simple rich text editor interface. It includes support
 Any node can be referenced in a note and will be represented accordingly to its type (module) e.g. images as images, other notes as references to the note etc.
 
 Copy any rich text and paste it into a new note. The content will be simplified for use in notes.
-
-Related tickets: #21
-
+ 
 ## Evernote
 
 Drag notes from macOS Evernote client to Collect. It is also possible to import any ENEX file (created by Evernote export functionality) by dragging on Collect window. So called "resources" from Evernote become separate media nodes in Collect. Evernote notes are read only. Future: A conversion to a Collect note is planned.
