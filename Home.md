@@ -1,4 +1,4 @@
-Go to:
+## Links
 
 - [Homepage](https://collect-app.com)
 - [Documentation](https://collect-app.com/help)
