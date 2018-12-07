@@ -33,3 +33,7 @@ On creation of a Collect container a password can be set. This will be used to e
 ## Sync
 
 The Collect container is an incremental store i.e. the data can be accessed and modified from different clients at the same time. If multiple client are accessing the changing the same information at the same time only one change will win. This might change in the future. For now make sure to avoid such situations if possible.
+
+## Trash
+
+Nodes can be put into Trash via context menu. To empty Trash open the context menu over the sidebar entry and select "Empty Trash".
