@@ -1,6 +1,6 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
-### Build 610 (2019-01-15)
+### macOS build 610 (2019-01-15)
 
 * Better pasteboard handling; more types; also dragging on app icon
 * support for audio and video 
