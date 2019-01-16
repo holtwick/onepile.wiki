@@ -1,5 +1,9 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
+### 2019-01-17
+
+- Fix creating new document
+
 ### 2019-01-16: macOS build 611
 
 - Paste media inside of note via `CMD + V`
