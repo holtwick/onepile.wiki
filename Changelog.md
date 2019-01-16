@@ -4,7 +4,9 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 - Paste media inside of note via `CMD + V`
 - New menu entries for `+`: `From Scanner` and `From Clipboard`
+- `kind` specifics for `media` type, like: `image`, `audio`, `video` and `pdf`
 - Fix filtering where starred nodes would not appear in respective type filters
+- Allow to add emails, but do not display yet
 - Add a status bar for debugging infos
 
 ### 2019-01-15: macOS build 610
