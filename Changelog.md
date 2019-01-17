@@ -5,6 +5,8 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Fix creating new document
 - Fix import dialog
 - Better inline representations per media kind
+- PDF preview (for now native)
+- Using full space for detailed representation
 
 ### 2019-01-16: macOS build 611
 
