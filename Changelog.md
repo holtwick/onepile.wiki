@@ -7,6 +7,7 @@ Planned:
 - Tags in sidebar as filter
 - Todos as list items
 - Finish gracefully and save any unsaved data before quit
+- Implement folders (probably rename them to something more intuitive like "group")
 
 ### 2019-01-17: macOS build 612
 
