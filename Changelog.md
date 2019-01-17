@@ -5,11 +5,11 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Better image representation
 - Rename "folders" to "collections"
 - Added "tags" as filter in the sidebar
+- Implement collections and tags in sidebar
 
 Planned:
 
-- Finish gracefully and save any unsaved data before quit
-- Implement collections and tags in sidebar
+- Finish gracefully and save any unsaved data before quit 
 - Todo items and multiline code 
 - OCR & PDF text extraction
 - Full text search for media
