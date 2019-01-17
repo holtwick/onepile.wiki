@@ -2,12 +2,14 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### 2019-01-17: macOS build XXX
 
+- Better image representation
+- Rename "folders" to "collections"
+- Added "tags" as filter in the sidebar
+
 Planned:
 
-- Tags in sidebar as filter
-- Todos as list items
 - Finish gracefully and save any unsaved data before quit
-- Implement folders (probably rename them to something more intuitive like "group")
+- Implement collections and tags in sidebar
 
 ### 2019-01-17: macOS build 612
 
