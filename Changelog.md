@@ -1,5 +1,13 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
+### 2019-01-17: macOS build XXX
+
+Planned:
+
+- Tags in sidebar as filter
+- Todos as list items
+- Finish gracefully and save any unsaved data before quit
+
 ### 2019-01-17: macOS build 612
 
 - Fix creating new document
