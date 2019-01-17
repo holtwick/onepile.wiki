@@ -11,6 +11,8 @@ Planned:
 - Finish gracefully and save any unsaved data before quit
 - Implement collections and tags in sidebar
 - Todo items and multiline code 
+- OCR & PDF text extraction
+- Full text search for media
 
 ### 2019-01-17: macOS build 612
 
