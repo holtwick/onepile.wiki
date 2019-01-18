@@ -7,11 +7,12 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Added "tags" as filter in the sidebar
 - Implement collections and tags in sidebar
 - Added a document icon
+- Overhauled lists and added todo list elements
 
 Planned:
 
 - Finish gracefully and save any unsaved data before quit 
-- Todo items and multiline code 
+- Multiline code 
 - OCR & PDF text extraction
 - Full text search for media
 
