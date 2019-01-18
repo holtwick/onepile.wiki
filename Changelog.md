@@ -6,6 +6,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Rename "folders" to "collections"
 - Added "tags" as filter in the sidebar
 - Implement collections and tags in sidebar
+- Added a document icon
 
 Planned:
 
