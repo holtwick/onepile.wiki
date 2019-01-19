@@ -8,6 +8,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Implement collections and tags in sidebar
 - Added a document icon
 - Overhauled lists and added todo list elements
+- Added horizontal rule AKA `<hr>`
 
 Planned:
 
