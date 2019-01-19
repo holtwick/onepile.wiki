@@ -16,6 +16,7 @@ Planned:
 - Finish gracefully and save any unsaved data before quit 
 - OCR & PDF text extraction
 - Full text search for media
+- Keyboard navigation in list
 
 ### 2019-01-17: macOS build 612
 
