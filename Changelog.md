@@ -9,11 +9,11 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Added a document icon
 - Overhauled lists and added todo list elements
 - Added horizontal rule AKA `<hr>`
+- Added multiline code with syntax highlight
 
 Planned:
 
 - Finish gracefully and save any unsaved data before quit 
-- Multiline code 
 - OCR & PDF text extraction
 - Full text search for media
 
