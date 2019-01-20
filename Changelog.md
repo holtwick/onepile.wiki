@@ -1,5 +1,15 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
+### Next Steps
+
+- Tables (without editing)
+- Create regular notes from Evernote notes
+- Finish gracefully and save any unsaved data before quit 
+- OCR & PDF text extraction
+- Full text search for media
+- Keyboard navigation in list
+- Immediate update of title and star in list; less flicker
+
 ### 2019-01-17: macOS build XXX
 
 - Better image representation
@@ -10,13 +20,6 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Overhauled lists and added todo list elements
 - Added horizontal rule AKA `<hr>`
 - Added multiline code with syntax highlight
-
-Planned:
-
-- Finish gracefully and save any unsaved data before quit 
-- OCR & PDF text extraction
-- Full text search for media
-- Keyboard navigation in list
 
 ### 2019-01-17: macOS build 612
 
