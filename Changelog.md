@@ -9,6 +9,10 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Full text search for media
 - Immediate update of title and star in list; less flicker
 
+### 2019-01-21: macOS build 614
+
+- Fix issue with up and down arrow keys in editor field
+
 ### 2019-01-21: macOS build 613
 
 - Better image representation
