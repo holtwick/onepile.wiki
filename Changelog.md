@@ -20,6 +20,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Added horizontal rule AKA `<hr>`
 - Added multiline code with syntax highlight
 - Keyboard navigation in list
+- `CMD + N` to create new entries
 
 ### 2019-01-17: macOS build 612
 
