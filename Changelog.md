@@ -12,6 +12,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 ### 2019-01-21: macOS build 614
 
 - Fix issue with up and down arrow keys in editor field
+- Do ground work for a clean app termination
 
 ### 2019-01-21: macOS build 613
 
