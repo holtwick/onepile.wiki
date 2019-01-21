@@ -21,6 +21,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Added multiline code with syntax highlight
 - Keyboard navigation in list
 - `CMD + N` to create new entries
+- `CMD + SHIFT + I` to toggle info palette
 
 ### 2019-01-17: macOS build 612
 
