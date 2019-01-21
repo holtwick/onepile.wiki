@@ -9,7 +9,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Full text search for media
 - Immediate update of title and star in list; less flicker
 
-### 2019-01-17: macOS build XXX
+### 2019-01-17: macOS build 613
 
 - Better image representation
 - Rename "folders" to "collections"
