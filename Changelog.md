@@ -2,7 +2,6 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### Next Steps
 
-- Tables (without editing)
 - Create regular notes from Evernote notes
 - OCR & PDF text extraction
 - Full text search for media
@@ -11,6 +10,8 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 ### 2019-01-22:
 
 - Finish gracefully and save any unsaved data before quit 
+- Tables (without editing)
+- More highlight colors
 
 ### 2019-01-21: macOS build 614
 
