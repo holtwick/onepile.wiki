@@ -4,10 +4,13 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 - Tables (without editing)
 - Create regular notes from Evernote notes
-- Finish gracefully and save any unsaved data before quit 
 - OCR & PDF text extraction
 - Full text search for media
 - Immediate update of title and star in list; less flicker
+
+### 2019-01-22:
+
+- Finish gracefully and save any unsaved data before quit 
 
 ### 2019-01-21: macOS build 614
 
