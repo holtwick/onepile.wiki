@@ -10,6 +10,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 ### 2019-01-22:
 
 - Finish gracefully and save any unsaved data before quit 
+- Much better paste results for garbage HTML, especially from Evernote
 - Tables (without editing)
 - More highlight colors
 
