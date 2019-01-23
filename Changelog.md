@@ -2,13 +2,15 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### Next Steps
 
-- Create regular notes from Evernote notes
+- Immediate update of title and star in list; less flicker
 - OCR & PDF text extraction
 - Full text search for media
-- Immediate update of title and star in list; less flicker
+- Allow full width images
+- Preferences and settings: Default view of images; unfolded stuff; last selections
 
 ### 2019-01-22:
 
+- Create regular notes from Evernote notes
 - Finish gracefully and save any unsaved data before quit 
 - Much better paste results for garbage HTML, especially from Evernote
 - Tables (without editing)
