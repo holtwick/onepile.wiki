@@ -8,6 +8,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Allow full width images
 - Preferences and settings: Default view of images; unfolded stuff; last selections
 - Navigation history
+- Markdown conversion
 
 ### 2019-01-22:
 
