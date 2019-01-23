@@ -9,7 +9,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Navigation history
 - Markdown conversion
 
-### 2019-01-22:
+### 2019-01-23: macOS build 617
 
 - Create regular notes from Evernote notes
 - Finish gracefully and save any unsaved data before quit 
