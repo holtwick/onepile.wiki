@@ -6,7 +6,6 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - OCR & PDF text extraction
 - Full text search for media
 - Allow full width images
-- Preferences and settings: Default view of images; unfolded stuff; last selections
 - Navigation history
 - Markdown conversion
 
@@ -17,6 +16,8 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Much better paste results for garbage HTML, especially from Evernote
 - Tables (without editing)
 - More highlight colors
+- Persist UI state like: Collapse state of tags, types and info; selected items; search
+- Add new tags from sidebar
 
 ### 2019-01-21: macOS build 614
 
