@@ -7,6 +7,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Markdown conversion
 1. Allow full width images inside notes
 1. Less flicker
+1. Select after import
 
 ### 2019-01-24: macOS build 618
 
