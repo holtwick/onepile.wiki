@@ -8,7 +8,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Allow full width images inside notes
 1. Less flicker
 
-### 2019-01-24: macOS build
+### 2019-01-24: macOS build 618
 
 - Live updates of list and sidebar
 - Navigation back and forward
