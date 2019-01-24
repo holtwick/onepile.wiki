@@ -5,9 +5,13 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Immediate update of title and star in list; less flicker
 - OCR & PDF text extraction
 - Full text search for media
-- Allow full width images
+- Allow full width images inside notes
 - Navigation history
 - Markdown conversion
+
+### 2019-01-24
+
+- Navigation back and forward
 
 ### 2019-01-23: macOS build 617
 
