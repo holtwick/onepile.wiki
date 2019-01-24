@@ -2,14 +2,15 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### Next Steps
 
-- Immediate update of title and star in list; less flicker
-- OCR & PDF text extraction
-- Full text search for media
-- Allow full width images inside notes
-- Markdown conversion
+1. OCR & PDF text extraction
+1. Full text search for media
+1. Markdown conversion
+1. Allow full width images inside notes
+1. Less flicker
 
 ### 2019-01-24: macOS build
 
+- Live updates of list and sidebar
 - Navigation back and forward
 - Fix title calculation
 - Fix AppStore issues
