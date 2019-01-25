@@ -10,6 +10,11 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Less flicker
 1. Select after import
 
+### 2019-01-25: iOS build 112
+
+- Update to the latest code
+- Try fixing Dropbox issue, but there is no way :(
+
 ### 2019-01-24: macOS build 618
 
 - Live updates of list and sidebar
