@@ -1,8 +1,7 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### Next Steps
-
-1. Improve search
+ 
 1. OCR & PDF text extraction
 1. Full text search for media
 1. Markdown conversion
@@ -12,6 +11,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 ### 2019-01-30: macOS
 
 - Share assets via OSX share dialog
+- Search for multiple terms at once
 - Highlight search results in list
 - Less flicker on update middle column
 
