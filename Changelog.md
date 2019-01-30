@@ -16,6 +16,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Less flicker on update middle column
 - Scroll list on keyboard navigation
 - Modification date updated correctly
+- CMD + SHIFT + F shortcut to focus "search" field
 
 ### 2019-01-29: macOS build 623
 
