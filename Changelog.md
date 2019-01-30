@@ -11,6 +11,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### 2019-01-30: macOS
 
+- Share assets via OSX share dialog
 - Highlight search results in list
 - Less flicker on update middle column
 
