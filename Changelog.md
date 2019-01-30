@@ -10,6 +10,16 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Less flicker
 1. Select after import
 
+### 2019-01-30: macOS
+
+- Highlight search results in list
+
+### 2019-01-29: macOS build 623
+
+- Search for word prefixes automatically
+- Image preview on mouse over for reference entries in text
+- Less inline styles allowed for headings
+
 ### 2019-01-25: iOS build 112
 
 - Update to the latest code
