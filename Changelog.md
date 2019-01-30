@@ -14,6 +14,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Search for multiple terms at once
 - Highlight search results in list
 - Less flicker on update middle column
+- Scroll list on keyboard navigation
 
 ### 2019-01-29: macOS build 623
 
