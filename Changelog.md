@@ -8,7 +8,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Allow full width images inside notes
 1. Select after import
 
-### 2019-01-30: macOS
+### 2019-01-30: macOS build 624
 
 - Share assets via OSX share dialog
 - Search for multiple terms at once
