@@ -7,12 +7,12 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Full text search for media
 1. Markdown conversion
 1. Allow full width images inside notes
-1. Less flicker
 1. Select after import
 
 ### 2019-01-30: macOS
 
 - Highlight search results in list
+- Less flicker on update middle column
 
 ### 2019-01-29: macOS build 623
 
