@@ -17,6 +17,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Scroll list on keyboard navigation
 - Modification date updated correctly
 - CMD + SHIFT + F shortcut to focus "search" field
+- Prepare for OCR and the like for the next release :)
 
 ### 2019-01-29: macOS build 623
 
