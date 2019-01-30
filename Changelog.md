@@ -15,6 +15,7 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 - Highlight search results in list
 - Less flicker on update middle column
 - Scroll list on keyboard navigation
+- Modification date updated correctly
 
 ### 2019-01-29: macOS build 623
 
