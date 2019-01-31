@@ -7,10 +7,12 @@ Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 1. Markdown conversion
 1. Allow full width images inside notes
 
-### 2019-01-31: macOS build xxx
+### 2019-01-31: macOS build 625
 
 - Apply OCR and search in images
 - Add a share extension (not yet functional)
+- Added a debug menu for internal info about the database
+- Fix a lot of memory leaks, now its sound
 
 ### 2019-01-30: macOS build 624
 
