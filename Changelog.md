@@ -1,12 +1,16 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
 ### Next Steps
- 
-1. OCR & PDF text extraction
-1. Full text search for media
+
+1. Select after import
+1. PDF text extraction
 1. Markdown conversion
 1. Allow full width images inside notes
-1. Select after import
+
+### 2019-01-31: macOS build xxx
+
+- Apply OCR and search in images
+- Add a share extension (not yet functional)
 
 ### 2019-01-30: macOS build 624
 
