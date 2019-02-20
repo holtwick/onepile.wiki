@@ -1,5 +1,7 @@
 Full change log at <https://github.com/holtwick/collect/wiki/Changelog>
 
+> Discontinued => Moved to private document
+
 ### Next Steps
 
 1. Select after import
